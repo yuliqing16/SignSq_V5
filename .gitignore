@@ -1,20 +1,16 @@
-# Built application files
+```
+# Android build outputs
+build/
+.gradle/
+*/build/
+
+# APKs
 *.apk
 *.ap_
 
-# Files for the Dalvik VM
-*.dex
-
-# Java class files
-*.class
-
 # Generated files
-bin/
 gen/
-
-# Gradle files
-.gradle/
-build/
+out/
 
 # Local configuration file (sdk path, etc)
 local.properties
@@ -25,49 +21,64 @@ proguard/
 # Log Files
 *.log
 
-# =========================
-# Operating System Files
-# =========================
+# Android Studio Navigation editor temp files
+.navigation/
 
-# OSX
-# =========================
+# Android Studio captures folder
+captures/
 
-.DS_Store
-.AppleDouble
-.LSOverride
+# IntelliJ IDEA artifacts
+*.iml
+*.iws
+.idea/
 
-# Thumbnails
-._*
+# Gradle cache
+.gradle/
 
-# Files that might appear on external disk
-.Spotlight-V100
-.Trashes
+# Android cache
+.cache/
 
-# Directories potentially created on remote AFP share
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.apdisk
-
-# Windows
-# =========================
-
-# Windows image file caches
+# Windows thumbnail cache
 Thumbs.db
 ehthumbs.db
 
-# Folder config file
-Desktop.ini
+# Mac OS X thumbnail cache
+.DS_Store
 
-# Recycle Bin used on file shares
-$RECYCLE.BIN/
+# Python-related ignores (if any Python components)
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
 
-# Windows Installer files
-*.cab
-*.msi
-*.msm
-*.msp
+# Temporary files
+*.tmp
+*.temp
+*.bak
 
-# Windows shortcuts
-*.lnk
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# IDE specific
+.vscode/
+.settings/
+.project
+.classpath
+```
