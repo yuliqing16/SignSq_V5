@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    
+    <application
+        android:name=".SignApplication"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="true">
+        
+        <activity android:name="com.ylq.fragment.LogActivity"/>
+        <activity android:name="com.ylq.sign.LoginRegisterActivity"/>
+        <activity android:name="com.ylq.sign.UserinfoActivity"/>
+        <activity android:name="com.ylq.sign.ImgShowActivity"/>
+        <activity android:name="com.ylq.sign.MainActivity"/>
+        <activity android:name="com.ylq.sign.SureBuyActivity"/>
+        <activity android:name="com.ylq.sign.ShareFunActivity"/>
+        <activity 
+            android:name="com.ylq.sign.SplashActivity" 
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:exported="true"
+            android:theme="@android:style/Theme.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" /> 
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
